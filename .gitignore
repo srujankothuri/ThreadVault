@@ -1,0 +1,6 @@
+build/
+*.o
+threadvault-server
+threadvault-client
+data/*.log
+.DS_Store
